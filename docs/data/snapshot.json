@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T09:40:20.984853+00:00",
+  "timestamp": "2026-12-19T15:11:21.464051+00:00",
   "date": "Saturday, December 19 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -30,11 +30,40 @@
     "recovery_rsi": {
       "low": 30,
       "high": 35,
-      "samples": 47,
+      "samples": 48,
       "median": 34.1
     }
   },
   "tickers": [
+    {
+      "ticker": "NVDA",
+      "price": 141.22,
+      "change": 2.5,
+      "volume": 377201600,
+      "expiry": "2026-12-21",
+      "dte": 2,
+      "pcr_vol": 0.41,
+      "pcr_oi": 0.6,
+      "gex": 47.16,
+      "gex_regime": "POSITIVE",
+      "call_premium": 121.89,
+      "put_premium": 11.93,
+      "unusual": true,
+      "score": 5,
+      "direction": "BULLISH",
+      "call_vol": 491802,
+      "put_vol": 202469,
+      "expiry_next_week": "2026-12-28",
+      "dte_next_week": 9,
+      "score_next_week": 5,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 35,
+        "high": 40,
+        "samples": 58,
+        "median": 37.5
+      }
+    },
     {
       "ticker": "RKLB",
       "price": 59.93,
@@ -177,7 +206,7 @@
         "low": 35,
         "high": 40,
         "samples": 57,
-        "median": 35.9
+        "median": 36.0
       }
     },
     {
@@ -452,12 +481,12 @@
       "pcr_oi": 0.63,
       "gex": 5.94,
       "gex_regime": "POSITIVE",
-      "call_premium": 122.5,
+      "call_premium": 122.49,
       "put_premium": 0.97,
       "unusual": true,
       "score": 5,
       "direction": "BULLISH",
-      "call_vol": 35374,
+      "call_vol": 35373,
       "put_vol": 8429,
       "expiry_next_week": "2026-12-28",
       "dte_next_week": 9,
@@ -524,8 +553,8 @@
       "recovery_rsi": {
         "low": 40,
         "high": 45,
-        "samples": 60,
-        "median": 35.9
+        "samples": 59,
+        "median": 36.1
       }
     },
     {
@@ -568,12 +597,12 @@
       "pcr_oi": 0.9,
       "gex": 4.37,
       "gex_regime": "POSITIVE",
-      "call_premium": 27.75,
+      "call_premium": 27.67,
       "put_premium": 5.41,
       "unusual": true,
       "score": 4,
       "direction": "BULLISH",
-      "call_vol": 32630,
+      "call_vol": 32622,
       "put_vol": 22438,
       "expiry_next_week": "2026-12-28",
       "dte_next_week": 9,
@@ -626,12 +655,12 @@
       "pcr_oi": 0.45,
       "gex": 3.23,
       "gex_regime": "POSITIVE",
-      "call_premium": 1.71,
+      "call_premium": 1.7,
       "put_premium": 1.27,
       "unusual": true,
       "score": 4,
       "direction": "BULLISH",
-      "call_vol": 8256,
+      "call_vol": 8255,
       "put_vol": 6647,
       "expiry_next_week": "2026-12-31",
       "dte_next_week": 12,
@@ -725,15 +754,38 @@
       "score_next_week": 2,
       "direction_next_week": "BULLISH",
       "recovery_rsi": null
-    },
-    {
-      "ticker": "NVDA",
-      "error": "database is locked",
-      "score": 0,
-      "direction": "NEUTRAL"
     }
   ],
   "top_picks": [
+    {
+      "ticker": "NVDA",
+      "price": 141.22,
+      "change": 2.5,
+      "volume": 377201600,
+      "expiry": "2026-12-21",
+      "dte": 2,
+      "pcr_vol": 0.41,
+      "pcr_oi": 0.6,
+      "gex": 47.16,
+      "gex_regime": "POSITIVE",
+      "call_premium": 121.89,
+      "put_premium": 11.93,
+      "unusual": true,
+      "score": 5,
+      "direction": "BULLISH",
+      "call_vol": 491802,
+      "put_vol": 202469,
+      "expiry_next_week": "2026-12-28",
+      "dte_next_week": 9,
+      "score_next_week": 5,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 35,
+        "high": 40,
+        "samples": 58,
+        "median": 37.5
+      }
+    },
     {
       "ticker": "RKLB",
       "price": 59.93,
@@ -790,35 +842,6 @@
         "high": 45,
         "samples": 59,
         "median": 37.0
-      }
-    },
-    {
-      "ticker": "AAPL",
-      "price": 337.76,
-      "change": 2.75,
-      "volume": 146100300,
-      "expiry": "2026-12-21",
-      "dte": 2,
-      "pcr_vol": 0.69,
-      "pcr_oi": 0.54,
-      "gex": 21.74,
-      "gex_regime": "POSITIVE",
-      "call_premium": 25.52,
-      "put_premium": 83.15,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 99532,
-      "put_vol": 68971,
-      "expiry_next_week": "2026-12-28",
-      "dte_next_week": 9,
-      "score_next_week": 5,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 40,
-        "high": 45,
-        "samples": 55,
-        "median": 35.9
       }
     }
   ]
