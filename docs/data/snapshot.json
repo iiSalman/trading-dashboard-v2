@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T15:20:55.458110+00:00",
+  "timestamp": "2026-12-26T19:30:08.954069+00:00",
   "date": "Saturday, December 26 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -703,30 +703,6 @@
       }
     },
     {
-      "ticker": "RKLB",
-      "price": 56.44,
-      "change": -1.66,
-      "volume": 7238500,
-      "expiry": "2026-12-31",
-      "dte": 5,
-      "pcr_vol": 0.7,
-      "pcr_oi": 0.63,
-      "gex": 1.05,
-      "gex_regime": "POSITIVE",
-      "call_premium": 0.71,
-      "put_premium": 0.65,
-      "unusual": false,
-      "score": 2,
-      "direction": "BULLISH",
-      "call_vol": 6694,
-      "put_vol": 4661,
-      "expiry_next_week": "2027-01-08",
-      "dte_next_week": 13,
-      "score_next_week": 2,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": null
-    },
-    {
       "ticker": "BABA",
       "price": 85.29,
       "change": 0.2,
@@ -749,6 +725,12 @@
       "score_next_week": 2,
       "direction_next_week": "BEARISH",
       "recovery_rsi": null
+    },
+    {
+      "ticker": "RKLB",
+      "error": "database is locked",
+      "score": 0,
+      "direction": "NEUTRAL"
     }
   ],
   "top_picks": [
