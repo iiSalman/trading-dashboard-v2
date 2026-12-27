@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T02:20:55.274322+00:00",
+  "timestamp": "2026-12-27T09:01:34.433207+00:00",
   "date": "Sunday, December 27 2026",
   "market_status": "CLOSED",
   "market_bias": "BULLISH",
@@ -350,8 +350,8 @@
       "recovery_rsi": {
         "low": 35,
         "high": 40,
-        "samples": 51,
-        "median": 37.4
+        "samples": 53,
+        "median": 37.8
       }
     },
     {
@@ -442,35 +442,6 @@
       }
     },
     {
-      "ticker": "BA",
-      "price": 162.22,
-      "change": 0.64,
-      "volume": 2917200,
-      "expiry": "2026-12-31",
-      "dte": 4,
-      "pcr_vol": 0.58,
-      "pcr_oi": 0.51,
-      "gex": 1.23,
-      "gex_regime": "POSITIVE",
-      "call_premium": 0.93,
-      "put_premium": 0.32,
-      "unusual": true,
-      "score": 5,
-      "direction": "BULLISH",
-      "call_vol": 5164,
-      "put_vol": 2993,
-      "expiry_next_week": "2027-01-08",
-      "dte_next_week": 12,
-      "score_next_week": 4,
-      "direction_next_week": "BULLISH",
-      "recovery_rsi": {
-        "low": 40,
-        "high": 45,
-        "samples": 54,
-        "median": 36.7
-      }
-    },
-    {
       "ticker": "OKLO",
       "price": 20.72,
       "change": 1.17,
@@ -526,6 +497,35 @@
         "high": 50,
         "samples": 56,
         "median": 37.7
+      }
+    },
+    {
+      "ticker": "BA",
+      "price": 162.22,
+      "change": 0.64,
+      "volume": 2917200,
+      "expiry": "2026-12-31",
+      "dte": 4,
+      "pcr_vol": 0.59,
+      "pcr_oi": 0.51,
+      "gex": 1.23,
+      "gex_regime": "POSITIVE",
+      "call_premium": 0.93,
+      "put_premium": 0.57,
+      "unusual": true,
+      "score": 4,
+      "direction": "BULLISH",
+      "call_vol": 5164,
+      "put_vol": 3023,
+      "expiry_next_week": "2027-01-08",
+      "dte_next_week": 12,
+      "score_next_week": 4,
+      "direction_next_week": "BULLISH",
+      "recovery_rsi": {
+        "low": 40,
+        "high": 45,
+        "samples": 54,
+        "median": 36.7
       }
     },
     {
